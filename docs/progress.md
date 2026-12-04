@@ -4,27 +4,23 @@
 
 ## 当前阶段
 
-Phase 1：实现 `platform-foundation` 模块。
+Phase 2：完成 `platform-foundation` 全部验收，进入 `product-catalog` 模块。
 
 ## 已完成
 
-- 完成项目范围初稿。
-- 完成架构边界初稿。
-- 完成 AI Coding 规范初稿。
-- 完成模块 Spec 规则和模板。
-- 关闭 `platform-foundation/questions.md` 全部待决问题，Spec 状态更新为 `Approved`。
-- 完成 `FND-01`：创建 Java 21 + Spring Boot 3.4.3 Maven 工程骨架与 Wrapper，`mvn test` 通过。
-- 完成 `FND-02`：提供应用启动入口与 `/api/v1/health` 健康检查接口，收敛 Actuator 暴露面。
-- 完成 `FND-03`：实现 `TraceIdFilter`、`MDC` 透传、稳定错误码与全局统一异常处理（屏蔽 5xx 堆栈泄漏）。
-- 完成 `FND-04`：接入 `Flyway` 基线迁移、`compose.yaml`（MySQL 8.4 + Redis 7.2）与组件降级健康探针。
+- 完成项目范围初稿、架构边界与 AI Coding 规范。
+- 完成 `platform-foundation` 模块全部任务（`FND-01` ~ `FND-05`），通过 12 项单元/Web/集成测试验收。
 
 ## 当前闸门
 
-已获编码授权，按 `tasks.md` 顺序逐个实现并推送 GitHub。
+编写并确认 `product-catalog` 模块 Spec，按 Task 推进商品、SKU、库存与结构化筛选实现。
 
 ## 下一步
 
-1. 执行 `FND-05`：完成测试与运行文档。
+1. 完成 `product-catalog` 五份 Spec 文档。
+2. 执行 `CAT-01`：商品与 SKU 表迁移及演示数据集初始化。
+3. 执行 `CAT-02`：商品目录查询、硬条件过滤与 SKU 解析服务。
+4. 执行 `CAT-03`：商品目录 REST 接口与集成测试。
 
 ## 阻塞项
 

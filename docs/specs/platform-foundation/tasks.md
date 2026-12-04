@@ -1,6 +1,6 @@
 # Platform Foundation Tasks
 
-状态：Approved
+状态：Done
 
 | ID | Task | 可观察行为 | 修改范围 | 验收 | 状态 |
 |---|---|---|---|---|---|
@@ -8,7 +8,7 @@
 | FND-02 | 提供应用启动和健康检查 | 应用启动后健康接口返回 200 | 启动类、健康接口、配置 | MockMvc 和手工请求 | DONE |
 | FND-03 | 实现 Trace ID 和统一错误 | 请求和错误响应都带 Trace ID | 过滤器、异常处理、错误模型 | 单元测试和 Web 测试 | DONE |
 | FND-04 | 接入 Flyway 与本地基础设施 | 本地启动后迁移可执行 | 迁移目录、Compose、配置 | 集成测试和启动日志 | DONE |
-| FND-05 | 完成测试与运行文档 | 新环境按 README 可启动 | README、示例配置、测试说明 | 文档走查和命令验证 | TODO |
+| FND-05 | 完成测试与运行文档 | 新环境按 README 可启动 | README、示例配置、测试说明 | 文档走查和命令验证 | DONE |
 
 ## FND-01
 
