@@ -19,7 +19,7 @@ Phase 2：完成 `platform-foundation` 全部验收，进入 `product-catalog` �
 
 1. 已完成 `product-catalog` 五份 Spec 文档。
 2. 已完成 `CAT-01`：商品与 SKU 表迁移及 5 大品类演示数据集初始化。
-3. 执行 `CAT-02`：商品目录查询、硬条件过滤与 SKU 解析服务。
+3. 已完成 `CAT-02`：商品目录仓储、硬条件排除过滤、RAG 回库核验与 SKU 歧义解析服务。
 4. 执行 `CAT-03`：商品目录 REST 接口与集成测试。
 
 ## 阻塞项
