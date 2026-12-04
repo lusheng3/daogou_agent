@@ -1,6 +1,6 @@
 # Platform Foundation Design
 
-状态：Review
+状态：Approved
 
 ## 1. 方案概览
 

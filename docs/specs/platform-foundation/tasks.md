@@ -1,6 +1,6 @@
 # Platform Foundation Tasks
 
-状态：Review
+状态：Approved
 
 | ID | Task | 可观察行为 | 修改范围 | 验收 | 状态 |
 |---|---|---|---|---|---|

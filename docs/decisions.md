@@ -32,9 +32,16 @@
 - 当前业务边界仍会随 Spec 调整。
 - 模块化单体足以展示边界设计。
 
-## D-003：Java 21 + Spring Boot 3.x + Maven
+## D-003：Java 21 + Spring Boot 3.4.3 + Maven
 
-状态：已采纳，精确版本待定
+状态：已采纳
+
+决定：
+
+- JDK 版本固定为 `Java 21`。
+- Spring Boot 版本锁定为 `3.4.3`。
+- 构建工具使用 `Maven` 并附带 `Maven Wrapper`。
+- 测试与本地轻量运行支持 `H2 (MODE=MySQL)`，标准基础设施使用 `MySQL 8.4` + `Redis 7.2`。
 
 原因：
 

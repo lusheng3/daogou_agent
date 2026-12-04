@@ -37,7 +37,7 @@ docs/specs/<module>/
 
 | 顺序 | 模块 | 当前状态 |
 |---|---|---|
-| 1 | `platform-foundation` | Review |
+| 1 | `platform-foundation` | Implementing |
 | 2 | `product-catalog` | Not Started |
 | 3 | `conversation` | Not Started |
 | 4 | `memory` | Not Started |

@@ -1,6 +1,6 @@
 # Platform Foundation Requirements
 
-状态：Review
+状态：Approved
 
 ## 1. 目标
 

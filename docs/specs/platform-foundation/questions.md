@@ -1,22 +1,21 @@
 # Platform Foundation Questions
 
-状态：Review
+状态：Approved
 
 ## 阻断问题
 
-| ID | 问题 | 影响 | 建议 | 状态 |
-|---|---|---|---|---|
-| Q-01 | Java 基础包名使用什么 | 影响工程目录和后续包名 | 使用 `com.lusheng.daogou` | OPEN |
-| Q-02 | Spring Boot 精确版本使用哪个 | 影响依赖兼容和构建 | 选择当前稳定 3.x 版本并在 FND-01 锁定 | OPEN |
-| Q-03 | Foundation 阶段是否启动 MySQL 和 Redis 容器 | 影响 FND-04 范围和本地依赖 | 两者都启动，Milvus 后置 | OPEN |
+暂无未决阻断问题。
 
 ## 非阻断问题
 
-| ID | 问题 | 影响 | 建议 | 状态 |
-|---|---|---|---|---|
-| Q-04 | 是否使用 Maven Wrapper | 影响新环境构建一致性 | 使用并提交 Wrapper 配置 | OPEN |
-| Q-05 | Actuator 是否对外暴露 | 影响安全面和运维说明 | 仅暴露 health 和 info | OPEN |
+暂无未决非阻断问题。
 
 ## 已关闭问题
 
-暂无。
+| ID | 问题 | 最终决定 | 状态 |
+|---|---|---|---|
+| Q-01 | Java 基础包名使用什么 | 使用 `com.lusheng.daogou`，后续按业务能力拆分 `platform`、`common`、`catalog`、`conversation`、`memory`、`routing`、`agent`、`tool`、`rag`、`cart`、`evaluation` 子包 | CLOSED |
+| Q-02 | Spring Boot 精确版本使用哪个 | 锁定为 `3.4.3`（适配 Java 21 LTS） | CLOSED |
+| Q-03 | Foundation 阶段是否启动 MySQL 和 Redis 容器 | `compose.yaml` 包含 `MySQL 8.4` 与 `Redis 7.2`；同时提供 `H2 (MySQL 兼容模式)` 测试与本地无容器回退配置，保证单测与无 Docker 环境开箱可跑；`Milvus` 在 `rag` 模块引入 | CLOSED |
+| Q-04 | 是否使用 Maven Wrapper | 提供 `mvnw`、`mvnw.cmd` 与 `.mvn/wrapper/maven-wrapper.properties` | CLOSED |
+| Q-05 | Actuator 是否对外暴露 | Actuator 仅暴露 `health,info`；业务侧提供 `GET /api/v1/health` 返回 `status`、`traceId` 与组件状态摘要 | CLOSED |

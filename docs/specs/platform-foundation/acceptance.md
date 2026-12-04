@@ -1,6 +1,6 @@
 # Platform Foundation Acceptance
 
-状态：Review
+状态：Approved
 
 ## 1. 前置条件
 
