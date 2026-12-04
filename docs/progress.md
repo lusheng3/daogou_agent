@@ -17,8 +17,8 @@ Phase 3：已完成 `platform-foundation` 与 `product-catalog`，进入 `conver
 
 ## 下一步
 
-1. 完成 `conversation` 五份 Spec 文档。
-2. 执行 `CNV-01`：会话、消息、有序商品展示卡（`display`）与全链路 `Trace` 数据迁移。
+1. 已完成 `conversation` 五份 Spec 文档。
+2. 已完成 `CNV-01`：会话、消息、有序商品展示卡（`display`）与全链路 `Trace` 数据迁移与仓储。
 3. 执行 `CNV-02`：确定性风控拦截、客户端消息幂等（`client_message_id`）、展示卡顺序持久化与运行取消服务。
 4. 执行 `CNV-03`：SSE 流式推送器、会话与 Trace 查询 REST API 及集成测试。
 
