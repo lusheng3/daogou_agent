@@ -4,23 +4,23 @@
 
 ## 当前阶段
 
-Phase 2：完成 `platform-foundation` 全部验收，进入 `product-catalog` 模块。
+Phase 3：已完成 `platform-foundation` 与 `product-catalog`，进入 `conversation` 会话与流式编排底座模块。
 
 ## 已完成
 
-- 完成项目范围初稿、架构边界与 AI Coding 规范。
-- 完成 `platform-foundation` 模块全部任务（`FND-01` ~ `FND-05`），通过 12 项单元/Web/集成测试验收。
+- 完成 `platform-foundation`（`FND-01` ~ `FND-05`）。
+- 完成 `product-catalog`（`CAT-01` ~ `CAT-03`）：5 大品类种子商品、多规格 SKU、硬条件过滤与 SKU 歧义解析、商品查询 REST 接口。
 
 ## 当前闸门
 
-编写并确认 `product-catalog` 模块 Spec，按 Task 推进商品、SKU、库存与结构化筛选实现。
+编写并确认 `conversation` 模块五份 Spec，落地 `session / message / display / agent_run / trace` 持久化、风控检查与 SSE 流式基础设施。
 
 ## 下一步
 
-1. 已完成 `product-catalog` 五份 Spec 文档。
-2. 已完成 `CAT-01`：商品与 SKU 表迁移及 5 大品类演示数据集初始化。
-3. 已完成 `CAT-02`：商品目录仓储、硬条件排除过滤、RAG 回库核验与 SKU 歧义解析服务。
-4. 执行 `CAT-03`：商品目录 REST 接口与集成测试。
+1. 完成 `conversation` 五份 Spec 文档。
+2. 执行 `CNV-01`：会话、消息、有序商品展示卡（`display`）与全链路 `Trace` 数据迁移。
+3. 执行 `CNV-02`：确定性风控拦截、客户端消息幂等（`client_message_id`）、展示卡顺序持久化与运行取消服务。
+4. 执行 `CNV-03`：SSE 流式推送器、会话与 Trace 查询 REST API 及集成测试。
 
 ## 阻塞项
 

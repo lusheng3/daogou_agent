@@ -38,8 +38,8 @@ docs/specs/<module>/
 | 顺序 | 模块 | 当前状态 |
 |---|---|---|
 | 1 | `platform-foundation` | Done |
-| 2 | `product-catalog` | Implementing |
-| 3 | `conversation` | Not Started |
+| 2 | `product-catalog` | Done |
+| 3 | `conversation` | Implementing |
 | 4 | `memory` | Not Started |
 | 5 | `query-rewrite` | Not Started |
 | 6 | `intent` | Not Started |
